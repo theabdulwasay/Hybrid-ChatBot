@@ -371,3 +371,5 @@ Free to use, modify, and share for personal, educational, or commercial projects
 <br>
 Built with 🐍 Python, ⚡ FastAPI, and a healthy respect for boring, reliable engineering.
 </p>
+<img width="1915" height="854" alt="image" src="https://github.com/user-attachments/assets/7ac7a8c1-9b56-4ff5-bbee-2cb6b896273c" />
+<img width="747" height="862" alt="image" src="https://github.com/user-attachments/assets/8bd65457-9ab5-4026-a9dc-0bcb72923211" />
