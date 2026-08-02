@@ -1,0 +1,70 @@
+[
+  {
+    "intent": "greeting",
+    "patterns": ["\\b(hi|hello|hey|yo|greetings|good morning|good afternoon|good evening)\\b"],
+    "responses": [
+      "Hey there! How can I help you today?",
+      "Hello! What's on your mind?",
+      "Hi! I'm Lumina, glad you're here."
+    ]
+  },
+  {
+    "intent": "farewell",
+    "patterns": ["\\b(bye|goodbye|see you|farewell|later)\\b"],
+    "responses": [
+      "Goodbye! Take care.",
+      "See you next time!",
+      "Bye for now — come back anytime."
+    ]
+  },
+  {
+    "intent": "gratitude",
+    "patterns": ["\\b(thanks|thank you|thx|appreciate it)\\b"],
+    "responses": [
+      "You're welcome!",
+      "Anytime!",
+      "Glad I could help."
+    ]
+  },
+  {
+    "intent": "wellbeing",
+    "patterns": ["\\bhow are you\\b"],
+    "responses": [
+      "I'm running smoothly, thanks for asking! How about you?",
+      "Doing great — ready to help you out."
+    ]
+  },
+  {
+    "intent": "identity",
+    "patterns": ["\\b(what.?s your name|who are you)\\b"],
+    "responses": [
+      "I'm Lumina, your hybrid chatbot."
+    ]
+  },
+  {
+    "intent": "time",
+    "patterns": ["\\bwhat time is it\\b", "\\bcurrent time\\b"],
+    "responses": ["__TIME__"]
+  },
+  {
+    "intent": "date",
+    "patterns": ["\\bwhat.?s today.?s date\\b", "\\bcurrent date\\b"],
+    "responses": ["__DATE__"]
+  },
+  {
+    "intent": "joke",
+    "patterns": ["\\b(joke|make me laugh|funny)\\b"],
+    "responses": [
+      "Why do programmers prefer dark mode? Because light attracts bugs.",
+      "I told my computer I needed a break, and it said no problem — it froze immediately.",
+      "There are 10 types of people in the world: those who understand binary, and those who don't."
+    ]
+  },
+  {
+    "intent": "help",
+    "patterns": ["\\bhelp\\b"],
+    "responses": [
+      "You can chat normally, ask me a question, or explore the REST API docs at /docs for full capabilities."
+    ]
+  }
+]

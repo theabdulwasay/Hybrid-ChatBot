@@ -1,0 +1,17 @@
+[
+  {"question": "What is your name", "answer": "I'm Lumina, a production-grade hybrid chatbot combining rule-based logic with retrieval-based intelligence.", "category": "identity"},
+  {"question": "What can you do", "answer": "I can chat with you, answer questions from my knowledge base, tell you the time and date, crack a joke, and I can be taught new answers through the /knowledge API.", "category": "identity"},
+  {"question": "Who created you", "answer": "I was built as a hybrid chatbot project: part scripted rules, part retrieval-based search over a knowledge base.", "category": "identity"},
+  {"question": "What is a hybrid chatbot", "answer": "A hybrid chatbot blends rule-based logic for predictable, structured replies with retrieval-based matching for flexible, knowledge-driven answers, giving you both reliability and flexibility.", "category": "concepts"},
+  {"question": "How do I add new knowledge to you", "answer": "Send a POST request to /api/v1/knowledge with a question and answer, or edit data/knowledge_base.json and reseed the database.", "category": "howto"},
+  {"question": "What is Python", "answer": "Python is a popular, easy-to-read programming language widely used for web development, data science, automation, and building things like me.", "category": "tech"},
+  {"question": "What is machine learning", "answer": "Machine learning is a field of AI where systems learn patterns from data instead of following only hand-written rules.", "category": "tech"},
+  {"question": "How does retrieval based matching work", "answer": "I convert your message and every known question into TF-IDF vectors, then use cosine similarity to find the closest match. If it's confident enough, I return the paired answer.", "category": "concepts"},
+  {"question": "Can you remember our conversation", "answer": "Yes — every session and message is persisted to a database, so conversation history can be retrieved by session id.", "category": "concepts"},
+  {"question": "Are you a real AI", "answer": "I'm a hybrid chatbot, not a large language model. I use pattern rules and TF-IDF similarity search rather than deep learning, which keeps me fast, transparent, and easy to audit.", "category": "identity"},
+  {"question": "What database do you use", "answer": "I use SQLite by default via SQLAlchemy, but the connection string is configurable so you can point me at PostgreSQL or MySQL in production.", "category": "tech"},
+  {"question": "How do I deploy you", "answer": "You can run me directly with uvicorn, or use the included Dockerfile and docker-compose.yml for a containerized deployment.", "category": "howto"},
+  {"question": "Is there an API", "answer": "Yes — I expose a REST API built with FastAPI, including endpoints for chat, knowledge management, and health checks, with interactive docs at /docs.", "category": "tech"},
+  {"question": "How do I run the tests", "answer": "Install the dev requirements and run pytest from the project root — the test suite covers the rule engine, retrieval engine, hybrid orchestrator, and the API layer.", "category": "howto"},
+  {"question": "What is cosine similarity", "answer": "Cosine similarity measures the angle between two vectors rather than their magnitude, which makes it well suited for comparing text represented as TF-IDF vectors.", "category": "concepts"}
+]

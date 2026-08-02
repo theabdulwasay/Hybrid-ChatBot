@@ -1,0 +1,30 @@
+services:
+  lumina:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile
+    image: lumina-chatbot:latest
+    container_name: lumina-chatbot
+    ports:
+      - "8000:8000"
+    environment:
+      - ENV=production
+      - DEBUG=false
+      - DATABASE_URL=sqlite:///./data/lumina.db
+      - REQUIRE_API_KEY=false
+      - RATE_LIMIT_REQUESTS=60
+      - RATE_LIMIT_WINDOW_SECONDS=60
+    volumes:
+      - lumina_data:/srv/lumina/data
+      - lumina_logs:/srv/lumina/logs
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8000/health')"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 10s
+
+volumes:
+  lumina_data:
+  lumina_logs:
